@@ -1,0 +1,32 @@
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+venv_new/
+backend/venv/
+backend/venv_new/
+
+# Node dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+
+# KYC uploads and identity test files
+backend/uploads/
+backend/test_id.png
+
+# Temporary files
+.pytest_cache/
+.mypy_cache/
+*.log
